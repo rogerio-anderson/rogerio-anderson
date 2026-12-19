@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Rogério 👋</h1>
 
 <p align="center">
-  <b>Backend developer (Rust) · Systems analyst</b> · Brazil 🇧🇷
+  <b>Software engineer · Backend (Rust) · Systems integration</b> · Brazil 🇧🇷
 </p>
 
 <p align="center">
@@ -19,11 +19,11 @@
 
 I build backends that connect modern apps to **legacy systems** without letting the legacy model leak into the new one. My daily work is understanding how old systems really behave, then wrapping them behind clean, well-tested boundaries, mostly in **Rust**.
 
-I've been working in tech since 2017. Today I'm a **Technical Specialist at TechSoft**, working as a systems analyst: gathering requirements, writing documentation, building features, tracking bugs, and handling data conversion and migration between systems.
+I've been working in tech since 2017. I'm currently a **Software Engineer at a company I can't name yet**, and I'm **open to new job opportunities**, including international ones.
 
-Before that, I was a **freelance developer** (2020–2024), delivering websites, e-commerce stores, ReactJS applications, and REST and GraphQL APIs, and a **Technical Specialist at TI Linux** (2017–2018), working with MySQL, Terminal Server environments, and Docker.
+Before that, I was a **Technical Specialist at TechSoft**, working as a systems analyst: gathering requirements, writing documentation, building features, tracking bugs, and handling data conversion and migration between systems. Earlier, I was a **freelance developer** (2020–2024), delivering websites, e-commerce stores, ReactJS applications, and REST and GraphQL APIs, and a **Technical Specialist at TI Linux** (2017–2018), working with MySQL, Terminal Server environments, and Docker.
 
-I'm currently studying **Software Engineering**, and I'm open to international opportunities.
+I'm currently studying **Software Engineering**.
 
 ## 🛠️ Tech stack
 
